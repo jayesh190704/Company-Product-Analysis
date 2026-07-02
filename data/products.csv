@@ -1,0 +1,145 @@
+product_id,product_name,category_id,brand_name,price,cost_price,stock_quantity,launch_date
+1,Smart Mouse,1,SoundMax,2505,1489.58,77,2024-11-23
+2,Ultra Mouse,1,ByteWave,759,421.97,136,2023-08-27
+3,Ultra Webcam,1,Voltify,2127,1474.44,239,2023-08-14
+4,Digital Webcam,1,SoundMax,552,387.37,106,2024-03-08
+5,Portable Speaker,1,TechNova,2262,1677.14,197,2023-04-15
+6,Smart Headphones,1,Voltify,3439,2474.36,160,2023-02-14
+7,Digital Webcam 2,1,Voltify,3599,2036.17,175,2024-10-05
+8,Ultra Speaker,1,TechNova,1068,597.19,141,2023-10-24
+9,Smart Keyboard,1,Voltify,3612,2187.41,211,2023-06-16
+10,Portable Speaker 2,1,TechNova,2686,1854.32,61,2024-09-15
+11,Wireless Webcam,1,TechNova,1837,1180.18,163,2024-10-17
+12,Ultra Keyboard,1,SoundMax,957,570.19,41,2023-11-20
+13,Digital Speaker,1,Voltify,2227,1631.56,186,2023-08-06
+14,Digital Headphones,1,ByteWave,1669,1006.37,151,2024-07-28
+15,Ultra Speaker 2,1,ByteWave,3770,2346.45,95,2024-06-05
+16,Digital Mouse,1,Voltify,1397,811.05,106,2024-11-27
+17,Digital Webcam 3,1,Voltify,3651,2286.71,264,2024-06-25
+18,Portable Webcam,1,Voltify,1437,986.27,299,2023-10-01
+19,Eco Mixer,2,BrightLiving,4460,2594.08,26,2023-09-27
+20,Turbo Air Fryer,2,HomeEase,6021,3670.94,284,2024-09-15
+21,Premium Air Fryer,2,BrightLiving,2222,1461.8,296,2023-01-01
+22,Turbo Kettle,2,CookMate,1058,605.57,210,2023-11-11
+23,Premium Mixer,2,KitchenPro,5546,4100.66,68,2024-05-12
+24,Compact Toaster,2,KitchenPro,1950,1329.8,109,2023-09-29
+25,Turbo Toaster,2,CookMate,2634,1938.05,127,2023-11-16
+26,Daily Juicer,2,BrightLiving,4487,3275.16,256,2023-05-04
+27,Premium Air Fryer 2,2,HomeEase,3668,2032.83,142,2024-08-25
+28,Premium Mixer 2,2,HomeEase,6697,4528.65,142,2023-03-11
+29,Compact Kettle,2,HomeEase,5110,3053.74,273,2023-08-08
+30,Turbo Air Fryer 2,2,CookMate,2889,2042.3,233,2023-07-14
+31,Compact Mixer,2,CookMate,3801,2412.55,264,2023-02-25
+32,Compact Mixer 2,2,CookMate,6864,4240.99,80,2023-09-12
+33,Premium Air Fryer 3,2,CookMate,2047,1298.57,167,2024-04-18
+34,Premium Mixer 3,2,CookMate,5407,3079.73,32,2023-04-06
+35,Premium Air Fryer 4,2,CookMate,4877,3151.87,230,2023-03-02
+36,Premium Blender,2,HomeEase,4097,2470.66,257,2023-10-20
+37,Comfort Backpack,3,CarryOn,1033,607.38,136,2023-03-01
+38,Slim Backpack,3,UrbanWear,3462,2121.24,50,2024-08-21
+39,Comfort Jacket,3,StyleNest,631,468.3,66,2023-07-10
+40,Classic Jacket,3,UrbanWear,3164,2285.56,231,2023-05-03
+41,Slim Jeans,3,UrbanWear,2935,1662.37,292,2023-11-20
+42,Urban Jeans,3,ModaOne,1376,829.9,92,2024-11-18
+43,Urban Hoodie,3,ModaOne,3478,2563.8,29,2024-04-14
+44,Slim Jacket,3,UrbanWear,699,459.61,284,2023-09-29
+45,Casual Shirt,3,UrbanWear,1399,872.84,105,2024-03-24
+46,Slim Backpack 2,3,ModaOne,2904,2168.62,295,2023-01-09
+47,Slim Shirt,3,UrbanWear,949,572.15,79,2024-07-20
+48,Casual Shirt 2,3,ModaOne,2876,1702.95,200,2023-07-28
+49,Urban Jacket,3,CarryOn,1427,1043.23,51,2023-04-05
+50,Comfort Shirt,3,UrbanWear,413,254.7,91,2024-10-14
+51,Urban Jeans 2,3,CarryOn,2658,1837.03,29,2023-04-25
+52,Classic Backpack,3,StyleNest,2633,1467.12,214,2024-08-19
+53,Slim Jeans 2,3,CarryOn,921,514.25,211,2023-02-10
+54,Urban Jeans 3,3,StyleNest,3130,1785.85,233,2024-09-27
+55,Daily Shampoo,4,PureSkin,561,407.44,37,2023-07-03
+56,Pure Body Lotion,4,PureSkin,745,433.47,80,2024-01-27
+57,Fresh Body Lotion,4,PureSkin,607,432.98,260,2023-12-25
+58,Pure Shampoo,4,PureSkin,247,168.46,229,2023-12-03
+59,Pure Face Wash,4,AuraLife,918,622.68,229,2024-11-26
+60,Soft Moisturizer,4,GlowCare,435,315.55,158,2023-07-02
+61,Soft Moisturizer 2,4,GlowCare,421,281.78,201,2023-11-18
+62,Glow Serum,4,GlowCare,987,720.41,122,2023-09-18
+63,Fresh Sunscreen,4,DermaGlow,202,132.1,300,2024-11-17
+64,Daily Moisturizer,4,DermaGlow,342,253.0,194,2024-09-30
+65,Pure Sunscreen,4,GlowCare,814,530.26,234,2023-12-01
+66,Glow Sunscreen,4,AuraLife,1334,767.66,240,2024-11-11
+67,Glow Sunscreen 2,4,PureSkin,1459,968.51,232,2024-07-15
+68,Fresh Moisturizer,4,AuraLife,629,400.03,189,2024-04-21
+69,Glow Body Lotion,4,PureSkin,1245,802.57,111,2024-11-05
+70,Fresh Moisturizer 2,4,AuraLife,390,278.34,145,2024-11-19
+71,Pure Shampoo 2,4,PureSkin,500,277.44,150,2024-05-01
+72,Soft Face Wash,4,DermaGlow,1047,761.41,124,2024-01-29
+73,Power Water Bottle,5,MoveOn,1507,1026.59,27,2023-04-20
+74,Power Yoga Mat,5,MoveOn,4542,2920.1,152,2023-05-05
+75,Power Yoga Mat 2,5,FlexCore,4650,3476.24,187,2024-03-29
+76,Flex Gym Bag,5,FlexCore,4787,3059.77,106,2024-05-01
+77,Power Dumbbell Set,5,MoveOn,2570,1807.13,291,2024-05-11
+78,Fit Dumbbell Set,5,FlexCore,933,646.3,145,2023-10-06
+79,Pro Dumbbell Set,5,FitStep,1432,830.8,221,2023-06-06
+80,Fit Shoes,5,FlexCore,3638,2241.65,263,2024-03-01
+81,Active Yoga Mat,5,FlexCore,3489,2550.35,35,2024-08-12
+82,Power Water Bottle 2,5,FitStep,3180,1938.92,224,2024-03-05
+83,Flex Gym Bag 2,5,MoveOn,4298,2552.51,248,2024-05-12
+84,Active Water Bottle,5,PeakPlay,3611,2509.05,264,2023-05-11
+85,Flex Track Pants,5,FitStep,3526,2356.7,38,2023-03-27
+86,Power Yoga Mat 3,5,FlexCore,1787,1000.82,219,2023-12-02
+87,Fit Water Bottle,5,PeakPlay,3063,2150.98,219,2023-10-12
+88,Power Dumbbell Set 2,5,FitStep,4151,2299.14,51,2023-12-25
+89,Fit Gym Bag,5,FitStep,628,440.13,151,2023-07-24
+90,Active Track Pants,5,MoveOn,2253,1296.03,83,2024-07-31
+91,Fresh Snack Combo,6,FarmDrop,1719,1072.28,83,2023-06-17
+92,Organic Rice Pack,6,DailyKart,787,523.48,217,2024-02-11
+93,Fresh Rice Pack,6,NutriLife,357,246.13,179,2024-12-01
+94,Healthy Rice Pack,6,DailyKart,860,564.63,214,2023-03-12
+95,Healthy Cereal Pack,6,FarmDrop,174,125.27,275,2023-04-19
+96,Family Tea Box,6,FreshLeaf,1597,927.22,115,2024-06-18
+97,Organic Dry Fruits,6,FreshLeaf,1101,701.46,162,2023-11-27
+98,Fresh Rice Pack 2,6,FarmDrop,1954,1250.87,262,2024-08-06
+99,Healthy Cereal Pack 2,6,FreshLeaf,837,465.15,191,2023-07-06
+100,Family Cooking Oil,6,FarmDrop,1782,1072.18,168,2024-09-02
+101,Organic Dry Fruits 2,6,DailyKart,1207,892.71,68,2023-09-05
+102,Family Snack Combo,6,NutriLife,1563,1008.48,276,2024-04-03
+103,Natural Rice Pack,6,FarmDrop,602,379.79,149,2023-11-10
+104,Healthy Tea Box,6,FreshLeaf,1282,841.23,242,2024-07-17
+105,Organic Tea Box,6,FreshLeaf,703,429.76,143,2023-05-04
+106,Fresh Tea Box,6,DailyKart,1670,1097.48,119,2023-07-16
+107,Fresh Cereal Pack,6,FreshLeaf,715,496.87,293,2024-09-03
+108,Organic Rice Pack 2,6,NutriLife,755,449.6,116,2023-11-06
+109,Beginner Career Guide,7,SkillPress,529,295.77,52,2024-07-20
+110,Modern Career Guide,7,SkillPress,902,652.77,276,2023-04-16
+111,Beginner Analytics Notes,7,InsightHub,729,470.75,199,2023-07-08
+112,Beginner Data Workbook,7,LearnLeaf,365,260.76,230,2024-05-18
+113,Beginner Analytics Notes 2,7,ReadSphere,404,234.26,180,2023-03-29
+114,Practical Python Guide,7,LearnLeaf,869,581.56,140,2024-06-19
+115,Complete Business Book,7,LearnLeaf,553,399.28,244,2023-11-09
+116,Essential Analytics Notes,7,ReadSphere,873,647.78,75,2023-08-01
+117,Practical Data Workbook,7,ReadSphere,409,244.57,63,2023-06-10
+118,Beginner Business Book,7,LearnLeaf,954,638.0,174,2023-02-03
+119,Practical Data Workbook 2,7,InsightHub,968,698.82,61,2023-08-28
+120,Modern Career Guide 2,7,SkillPress,684,391.9,140,2024-10-25
+121,Practical Data Workbook 3,7,SkillPress,322,180.94,182,2024-09-01
+122,Essential Data Workbook,7,LearnLeaf,376,242.05,180,2024-02-17
+123,Modern Analytics Notes,7,LearnLeaf,697,394.56,45,2024-03-18
+124,Modern Analytics Notes 2,7,InsightHub,275,156.27,35,2024-11-19
+125,Modern Analytics Notes 3,7,ReadSphere,1030,722.29,265,2024-06-15
+126,Complete Data Workbook,7,SkillPress,848,540.33,276,2023-04-04
+127,Smart Planner,8,PlanWise,1514,929.92,78,2023-06-14
+128,Daily Pen Set,8,PlanWise,1329,907.06,230,2024-07-17
+129,Professional Pen Set,8,WorkMate,1437,862.89,84,2024-02-18
+130,Premium Notebook,8,PlanWise,1841,1032.51,290,2024-01-06
+131,Premium Pen Set,8,PlanWise,360,212.66,92,2023-10-22
+132,Smart Laptop Stand,8,PlanWise,646,359.03,147,2023-06-12
+133,Daily Office Chair Cushion,8,WorkMate,2411,1522.78,140,2023-04-27
+134,Smart Notebook,8,OfficePro,2190,1613.0,174,2024-06-05
+135,Daily Pen Set 2,8,PlanWise,2083,1247.19,99,2024-01-28
+136,Executive Office Chair Cushion,8,OfficePro,434,262.68,237,2023-12-15
+137,Premium Planner,8,WorkMate,1307,908.64,275,2023-06-02
+138,Smart Office Chair Cushion,8,PlanWise,1562,962.95,218,2024-04-11
+139,Daily Desk Organizer,8,OfficePro,2491,1560.85,235,2023-02-14
+140,Daily Laptop Stand,8,PlanWise,1710,1072.54,102,2024-05-22
+141,Professional Desk Organizer,8,DeskCraft,560,405.91,250,2023-04-13
+142,Premium Pen Set 2,8,WorkMate,739,467.04,104,2023-03-18
+143,Smart Planner 2,8,DeskCraft,1777,1208.3,193,2024-11-21
+144,Premium Pen Set 3,8,DeskCraft,2147,1555.45,43,2024-09-24

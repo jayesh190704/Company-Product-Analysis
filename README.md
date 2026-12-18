@@ -2,37 +2,42 @@
 
 An end-to-end retail sales analysis project using Python and an optional MySQL workflow. It explores product and category performance, customer purchasing behavior, monthly revenue, and regional sales using a generated e-commerce dataset.
 
-## Project overview
+## Project Overview
 
-The project demonstrates a practical data-analysis workflow:
+This project demonstrates a practical data analytics workflow:
 
-1. Generate related category, product, customer, order, and order-item data.
-2. Inspect data types, missing values, and duplicate rows.
-3. Join the tables into an analysis-ready sales dataset.
+1. Generate category, product, customer, order, and order-item datasets.
+2. Perform data cleaning and data quality checks.
+3. Join related tables into an analysis-ready dataset.
 4. Calculate business KPIs and summary tables.
-5. Create charts and export results for reporting.
+5. Perform Exploratory Data Analysis (EDA).
+6. Create visualizations and generate business insights.
 
-The Python analysis reads CSV files directly; MySQL is optional and is not required to run the EDA.
+Python analysis uses CSV files directly. MySQL is optional.
 
-## Business questions
+## Business Questions
 
-- How much revenue was generated, and how does it change over time?
-- Which products and categories contribute the most revenue?
-- Which customers and regions generate the most revenue?
-- What does the order value distribution look like?
-- How do product prices vary between categories?
+- Which products generate the highest revenue?
+- Which categories perform best?
+- Who are the top customers?
+- What are the monthly sales trends?
+- Which regions generate the most revenue?
+- How does order value vary?
 
 Cancelled and returned orders are excluded from revenue analysis.
 
-## Technologies
+## Technologies Used
 
 - Python
-- pandas and NumPy
-- Matplotlib and Seaborn
-- MySQL (optional)
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- MySQL
+- SQL
 - CSV
 
-## Project structure
+## Project Structure
 
 ```text
 Company_Product_analysis/
@@ -43,10 +48,10 @@ Company_Product_analysis/
 │   ├── orders.csv
 │   ├── products.csv
 │   ├── dataset_notes.md
-│   └── eda_outputs/                 # Generated summary CSVs
-├── images/                          # Generated chart PNGs
+│   └── eda_outputs/
+├── images/
 ├── notebooks/
-│   ├── 01_eda_client_ready.py       # Main EDA script; supports # %% cells
+│   ├── 01_eda_client_ready.py
 │   └── eda_client_presentation_guide.md
 ├── scripts/
 │   └── generate_dataset.py
@@ -60,141 +65,138 @@ Company_Product_analysis/
 
 ## Requirements
 
-- Python 3.10 or newer is recommended.
-- PowerShell commands below are written for Windows.
-- MySQL is only needed for the optional database workflow.
-
-This repository does not currently include a `requirements.txt`; the dependencies are installed directly below.
+- Python 3.10 or newer
+- VS Code
+- MySQL (optional)
 
 ## Setup
 
-Open PowerShell in the project root:
+Clone the repository:
 
-```powershell
-cd "D:\DATA SCIENCE\project\python\Company_Product_analysis"
+```bash
+git clone https://github.com/jayesh190704/Company-Product-Analysis.git
 ```
 
-Create and activate a virtual environment:
+Navigate to the project:
+
+```bash
+cd Company-Product-Analysis
+```
+
+Create virtual environment:
+
+```bash
+py -m venv .venv
+```
+
+Activate virtual environment:
 
 ```powershell
-py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install the Python dependencies:
+Install dependencies:
 
-```powershell
+```bash
 python -m pip install --upgrade pip
 python -m pip install numpy pandas matplotlib seaborn
 ```
 
-If PowerShell blocks activation, use the virtual environment's interpreter directly, for example:
+## Generate Dataset
 
-```powershell
-.\.venv\Scripts\python.exe -m pip install numpy pandas matplotlib seaborn
+```bash
+python scripts/generate_dataset.py
 ```
 
-## Generate the dataset
+The dataset generator creates five CSV files:
 
-From the project root:
+- Categories
+- Products
+- Customers
+- Orders
+- Order Items
 
-```powershell
-python .\scripts\generate_dataset.py
+The generated dataset contains 8 categories, 144 products, 1,400 customers, 3,800 orders, and 7,776 order items.
+
+## Run Data Analysis
+
+```bash
+python notebooks/01_eda_client_ready.py
 ```
 
-This writes five CSV files to `data\`. Running the generator again replaces those generated files. The generator uses a fixed random seed.
+The analysis performs:
 
-The current dataset contains 8 categories, 144 products, 1,400 customers, 3,800 orders, and 7,776 order items. The order-item count depends on the generated order contents.
+- Data cleaning and validation
+- Missing value analysis
+- Duplicate checking
+- Data merging
+- Business KPI calculations
+- Exploratory Data Analysis
+- Business insights generation
 
-## Run the analysis
+## Analysis and Visualizations
 
-Run the full EDA from the project root:
+The project generates the following visualizations:
 
-```powershell
-python .\notebooks\01_eda_client_ready.py
-```
+- Monthly Revenue Trend
+- Revenue by Category
+- Top 10 Products by Revenue
+- Revenue Share by Region
+- Order Value Distribution
+- Product Price Distribution by Category
+- Monthly Revenue by Region Heatmap
 
-The script prints data previews, shapes, missing-value and duplicate checks, KPI results, summary tables, and a short business insight summary. It saves the generated summary tables in `data\eda_outputs\` and chart images in `images\`.
+## Output Files
 
-With an interactive Matplotlib backend, chart windows open one at a time. Close each window to continue to the next chart. If charts do not open, clear a previously set headless backend:
+Analysis results are exported into `data/eda_outputs/`.
 
-```powershell
-Remove-Item Env:MPLBACKEND -ErrorAction SilentlyContinue
-python .\notebooks\01_eda_client_ready.py
-```
+- kpi_summary.csv
+- monthly_revenue.csv
+- category_revenue.csv
+- top_10_products.csv
+- top_10_customers.csv
+- region_revenue.csv
+- city_revenue.csv
+- order_value_table.csv
+- customer_order_summary.csv
+- monthly_region_heatmap.csv
 
-To run without opening chart windows (the chart images are still saved):
+Charts are saved in the `images/` directory.
 
-```powershell
-$env:MPLBACKEND = "Agg"
-python .\notebooks\01_eda_client_ready.py
-Remove-Item Env:MPLBACKEND
-```
+## MySQL Database Workflow
 
-The analysis file uses `# %%` cell markers and can also be run cell-by-cell in VS Code with the Python and Jupyter extensions.
+MySQL is optional for this project.
 
-## Analysis and output files
+SQL scripts are available in the `sql/` directory:
 
-The analysis creates these charts:
+1. Database and table creation
+2. Sample data insertion
+3. Generated CSV data loading
+4. Database design documentation
 
-- Monthly revenue trend
-- Revenue by category
-- Top 10 products by revenue
-- Revenue share by region
-- Order value distribution
-- Product price spread by category
-- Monthly revenue by region heatmap
+**Note:** Some SQL scripts drop or truncate existing tables. Back up important data before executing them.
 
-It exports the following CSV summary tables to `data\eda_outputs\`:
+## Skills Demonstrated
 
-- `kpi_summary.csv`
-- `monthly_revenue.csv`
-- `category_revenue.csv`
-- `top_10_products.csv`
-- `top_10_customers.csv`
-- `region_revenue.csv`
-- `city_revenue.csv`
-- `order_value_table.csv`
-- `customer_order_summary.csv`
-- `monthly_region_heatmap.csv`
+- Python Programming
+- SQL and Database Design
+- Data Cleaning
+- Data Analysis
+- Exploratory Data Analysis
+- Data Visualization
+- Business Analytics
+- Data Interpretation
 
-## Dataset overview
+## Future Improvements
 
-| File                | Contents                                                                 |
-| ------------------- | ------------------------------------------------------------------------ |
-| `categories.csv`  | Category and department names                                            |
-| `products.csv`    | Product names, categories, brands, prices, cost, stock, and launch dates |
-| `customers.csv`   | Customer names, email, location, and signup dates                        |
-| `orders.csv`      | Order dates, statuses, payment methods, and shipping locations           |
-| `order_items.csv` | Products per order, quantities, unit prices, discounts, and line totals  |
-
-The relational model links categories to products, customers to orders, and orders/products to order items. See [sql/00_database_design_notes.md](sql/00_database_design_notes.md) for the schema details.
-
-## Optional MySQL workflow
-
-The SQL scripts can be used to practice loading and querying the same data in MySQL:
-
-1. Install and start MySQL, then connect with a MySQL client.
-2. Run `sql/01_create_tables.sql` to create the database and tables.
-3. Optionally run `sql/02_insert_sample_data.sql` to insert a small sample dataset.
-4. Generate the CSV dataset if needed, enable `LOCAL INFILE` in MySQL and in the client, then run `sql/03_load_generated_csv.sql` to import it.
-
-**Caution:** `01_create_tables.sql` drops and recreates the project tables. `03_load_generated_csv.sql` truncates the tables before importing. Back up any data you need before running these scripts. The CSV loading script contains absolute paths from the original development machine; update each `LOAD DATA LOCAL INFILE` path to match your local checkout. Both the MySQL server and client must permit local infile loading.
-
-## Troubleshooting
-
-- **A CSV file is missing:** Run `python .\scripts\generate_dataset.py` from the project root.
-- **A package import fails:** Activate `.venv` and install the dependencies listed in Setup.
-- **Charts are saved but no windows appear:** Clear `MPLBACKEND` using the interactive command above.
-- **MySQL cannot find a CSV file:** Update the absolute paths in `sql/03_load_generated_csv.sql` and check `LOCAL INFILE` settings.
-
-## Presentation guide
-
-See [notebooks/eda_client_presentation_guide.md](notebooks/eda_client_presentation_guide.md) for suggestions on presenting the analysis and charts to stakeholders.
+- Interactive Power BI Dashboard
+- Advanced SQL Analytics
+- Automated Report Generation
+- Interactive Business Intelligence Dashboard
 
 ## Author
 
 **Jayesh Marathe**
 
-- GitHub: [jayesh190704](https://github.com/jayesh190704)
-- LinkedIn: [jayeshmarathe9723](https://www.linkedin.com/in/jayeshmarathe9723)
+- GitHub: https://github.com/jayesh190704
+- LinkedIn: https://www.linkedin.com/in/jayeshmarathe9723
